@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Madhav Sree
 
-<!--
-**madhav-sree/madhav-sree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ECE Undergraduate at VIT Chennai (2024–2028) | CGPA: 9.13
 
-Here are some ideas to get you started:
+## Focus
+VLSI Design | RTL Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Verilog HDL
+- ASIC Design Flow
+
+## Tools & Languages
+- Cadence Virtuoso
+- Python | Java
+
+## Projects
+- CNTFET vs 45nm CMOS Inverter Benchmarking — Cadence Virtuoso
+
+## Connect
+linkedin.com/in/madhav-sree
